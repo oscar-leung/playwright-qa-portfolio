@@ -2,7 +2,7 @@
 
 End-to-end and API test automation suite built with [Playwright](https://playwright.dev) and TypeScript, using the Page Object Model. Runs against [Sauce Demo](https://www.saucedemo.com) (UI) and [jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com) (API) — both free, publicly available services intended for test automation practice.
 
-![Playwright Tests](https://github.com/oscar-leung/qa-portfolio/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/oscar-leung/playwright-qa-portfolio/actions/workflows/playwright.yml/badge.svg)
 
 ## What's covered
 
@@ -12,7 +12,7 @@ End-to-end and API test automation suite built with [Playwright](https://playwri
 - **A documented UI defect** — `problem_user` renders a duplicate broken image for every product; captured as an expected-failure test via `test.fail()` rather than skipped or silently ignored
 - **API** — GET/POST/PUT/DELETE against a REST API, including a 404 case
 
-26 tests total across 4 Playwright projects (`setup`, `login`, `authenticated`, `api`), plus a `firefox` project configured for cross-browser coverage on demand.
+19 tests across 4 Playwright projects (`setup`, `login`, `authenticated`, `api`), plus a `firefox` project that re-runs the 7 authenticated tests for cross-browser coverage on demand (26 in total).
 
 ## Why it's structured this way
 

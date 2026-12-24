@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
+    "typecheck": "tsc --noEmit",
     "test:report": "playwright show-report"
   },
   "keywords": [],
