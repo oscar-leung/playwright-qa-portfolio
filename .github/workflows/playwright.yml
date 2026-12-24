@@ -21,6 +21,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Type-check
+        run: npm run typecheck
+
       # Only Chromium is installed in CI - it's what the "login" and
       # "authenticated" projects use, plus the "api" project needs no
       # browser at all. Firefox is configured in playwright.config.ts and
