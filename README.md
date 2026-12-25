@@ -10,4 +10,4 @@ Go there for the current code and the published reports:
 - Nightly reports: https://oscar-leung.github.io/qa-portfolio/
 - Case studies: https://github.com/oscar-leung/qa-portfolio/tree/main/case-studies
 
-This repository is kept for history. The code here is the pre-merge snapshot: Playwright + TypeScript, Page Object Model, storageState auth reuse, UI tests against Sauce Demo and API tests against jsonplaceholder, with a `test.fail()`-pinned known defect. Its own CI still runs (badge above). `STUDY_GUIDE.md` is still useful as notes on why the suite is structured the way it is.
+This repository is kept for history. The code here is the pre-merge snapshot: Playwright + TypeScript, Page Object Model, storageState auth reuse, UI tests against Sauce Demo and API tests against jsonplaceholder, with a `test.fail()`-pinned known defect. Its own CI still runs (badge above).
